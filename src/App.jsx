@@ -54,6 +54,7 @@ function App() {
 
   return (
     <div style={s.page}>
+      <h1>Fetch on Load - useEffect</h1>
       {users.map((user) => (
         <div style={s.card} key={user.id}>
           <div>
